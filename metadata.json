@@ -1,0 +1,6 @@
+{
+  "name": "MADDEN NFL 19 – XBOX GUIDE",
+  "description": "La guía completa de controles de Xbox, jugadas, movimientos especiales y modos de juego de Madden NFL 19.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
